@@ -1,0 +1,2 @@
+# proyek-game
+baru belajar 
